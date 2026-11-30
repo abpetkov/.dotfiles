@@ -1,0 +1,49 @@
+onboarding = false
+
+[terminal]
+default_shell = "/bin/zsh"
+shell_mode = "login"
+
+[theme]
+name = "kanagawa"
+auto_switch = false
+
+[theme.custom]
+sidebar_bg = "#2D2A2E"
+panel_bg = "#2D2A2E"
+[ui]
+prompt_new_tab_name = false
+window_title = "{workspace}"
+
+status_indicators = "symbols"
+[keys]
+prefix = "ctrl+s"
+
+# Custom key bindings
+next_agent = "prefix+a"
+previous_agent = "prefix+shift+a"
+focus_agent = "prefix+alt+1..9"
+next_workspace = "prefix+]"
+previous_workspace = "prefix+shift+]"
+switch_workspace = "prefix+shift+1..9"
+remove_worktree = "prefix+shift+k"
+
+[[keys.command]]
+key = "prefix+alt+g"
+type = "popup"
+command = "/opt/homebrew/bin/lazygit"
+description = "lazygit"
+width = "90%"
+height = "90%"
+
+[[keys.command]]
+key = "prefix+alt+y"
+type = "pane"
+command = "/opt/homebrew/bin/yazi"
+description = "yazi"
+
+[[keys.command]]
+key = "prefix+alt+n"
+type = "pane"
+command = "/opt/homebrew/bin/nvim ."
+description = "neovim"
