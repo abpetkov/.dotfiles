@@ -1,0 +1,16 @@
+# Initialize
+id = "worktree-tabs"
+name = "Worktree Tabs"
+version = "0.1.0"
+min_herdr_version = "0.9.0"
+description = "Open agents, review, code, and server tabs in new workspaces and worktrees"
+platforms = ["macos", "linux"]
+
+# Handle workspace create event
+[[events]]
+on = "workspace.created"
+command = ["bash", "apply-tab-layout.sh", "workspace"]
+
+[[events]]
+on = "worktree.created"
+command = ["bash", "apply-tab-layout.sh", "worktree"]
