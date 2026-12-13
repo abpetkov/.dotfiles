@@ -37,6 +37,14 @@ width = "90%"
 height = "90%"
 
 [[keys.command]]
+key = "prefix+alt+h"
+type = "popup"
+command = "/opt/homebrew/bin/nvim ~/.dotfiles/herdr/shortcuts.md"
+description = "shortcuts cheatsheet"
+width = "70%"
+height = "85%"
+
+[[keys.command]]
 key = "prefix+alt+y"
 type = "pane"
 command = "/opt/homebrew/bin/yazi"
