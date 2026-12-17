@@ -1,0 +1,12 @@
+# `mise use -g <tool>@<version>` edits this file in place.
+[tools]
+node = "lts"
+python = "3.14"
+ruby = "3.4"
+
+[settings]
+# Read per-project version files (off by default):
+# node: .nvmrc, .node-version, package.json
+# python: .python-version
+# ruby: .ruby-version, Gemfile
+idiomatic_version_file_enable_tools = ["node", "python", "ruby"]
